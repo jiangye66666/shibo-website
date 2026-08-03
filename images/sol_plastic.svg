@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8e8e8"/>
+      <stop offset="100%" style="stop-color:#f8f8f8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect x="280" y="180" width="240" height="140" rx="10" fill="#d8d8d8"/>
+  <text x="400" y="245" text-anchor="middle" font-size="18" fill="#aaa" font-family="Microsoft Yahei,sans-serif">📷 图片占位</text>
+  <text x="400" y="270" text-anchor="middle" font-size="13" fill="#ccc" font-family="Microsoft Yahei,sans-serif">请替换为实际图片</text>
+</svg>
